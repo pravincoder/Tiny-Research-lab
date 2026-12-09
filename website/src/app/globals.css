@@ -1,45 +1,27 @@
 @import "tailwindcss";
 
 :root {
-  --navy: #101827;
-  --panel: #182437;
-  --surface: #f4f6fa;
-  --card: #ffffff;
+  --bg-deep: #060913;
+  --bg-panel: #0d1424;
   --violet: #635bff;
   --teal: #35bfa3;
-  --slate-muted: #94a3b8;
-  --ink: #0f172a;
-  --ink-secondary: #475569;
-  --border-subtle: #e2e8f0;
+  --cyan: #38bdf8;
+  --ink-light: #f8fafc;
+  --ink-muted: #94a3b8;
 }
 
 @theme inline {
-  --color-navy: var(--navy);
-  --color-panel: var(--panel);
-  --color-surface: var(--surface);
-  --color-card: var(--card);
-  --color-violet: var(--violet);
-  --color-teal: var(--teal);
-  --color-slate-muted: var(--slate-muted);
-  --color-ink: var(--ink);
-  --color-ink-secondary: var(--ink-secondary);
-  --color-border-subtle: var(--border-subtle);
-
   --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
 }
 
 @layer base {
-  html {
-    scroll-behavior: smooth;
-  }
-
+  html,
   body {
-    background-color: var(--surface);
-    color: var(--ink);
+    background-color: var(--bg-deep);
+    color: var(--ink-light);
     font-family: var(--font-sans);
-    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -49,7 +31,7 @@
   h3,
   h4 {
     font-family: var(--font-heading);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.025em;
   }
 
   code,
@@ -59,17 +41,127 @@
   }
 }
 
-/* Subtle architectural grid background for research diagrams and dark hero surfaces */
-.bg-research-grid {
+.bg-lab-grid {
   background-image:
-    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
-  background-size: 28px 28px;
+    linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 45%, transparent 100%);
 }
 
-.bg-research-grid-light {
-  background-image:
-    linear-gradient(to right, rgba(16, 24, 39, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(16, 24, 39, 0.04) 1px, transparent 1px);
-  background-size: 28px 28px;
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes floatOrb {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(0, -18px, 0) scale(1.06);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.45;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+@keyframes gradientShift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes scanLine {
+  0% {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.5;
+  }
+  80% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 24s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spinReverse 16s linear infinite;
+}
+
+.animate-float-orb {
+  animation: floatOrb 7s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  animation: shimmerSweep 2.6s ease-in-out infinite;
+}
+
+.animate-gradient-text {
+  background-size: 200% 200%;
+  animation: gradientShift 6s ease infinite;
+}
+
+.animate-scan-line {
+  animation: scanLine 8s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-spin-reverse,
+  .animate-float-orb,
+  .animate-pulse-glow,
+  .animate-shimmer,
+  .animate-gradient-text,
+  .animate-scan-line {
+    animation: none;
+  }
 }

@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
-import { SiteFooter } from "@/components/SiteFooter";
-import { SiteHeader } from "@/components/SiteHeader";
-import { SITE_CONFIG } from "@/config/site";
 import "./globals.css";
 
 const spaceGrotesk = Space_Grotesk({
@@ -24,11 +21,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: {
-    default: `${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`,
-    template: `%s | ${SITE_CONFIG.name}`,
-  },
-  description: SITE_CONFIG.description,
+  title: "Pravin's Research Lab — Building in Progress",
+  description:
+    "Pravin's Research Lab is currently being built. Focused on core language model research and experiments.",
 };
 
 export default function RootLayout({
@@ -41,12 +36,10 @@ export default function RootLayout({
       lang="en"
       className={`${spaceGrotesk.variable} ${inter.variable} ${jetbrainsMono.variable} h-full`}
     >
-      <body className="flex min-h-full flex-col bg-surface text-ink antialiased">
-        <SiteHeader />
-        <main id="main-content" className="flex-1">
+      <body className="flex min-h-full flex-col bg-[#060913] text-slate-50 antialiased selection:bg-violet-500/30 selection:text-teal-200">
+        <main id="main-content" className="flex flex-1 flex-col">
           {children}
         </main>
-        <SiteFooter />
       </body>
     </html>
   );
