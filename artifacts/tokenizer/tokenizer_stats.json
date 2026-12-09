@@ -1,0 +1,296 @@
+{
+  "num_merges": 1199,
+  "vocab_size": 1460,
+  "validation_samples": 45,
+  "total_tokens": 2289,
+  "total_words": 1843,
+  "total_bytes": 13047,
+  "avg_tokens_per_word": 1.242,
+  "avg_bytes_per_token": 5.6999,
+  "token_fertility": 1.242,
+  "tech_terms_evaluated": 20,
+  "single_token_terms": 5,
+  "single_token_percentage": 25.0,
+  "term_coverage_details": {
+    "transformer": {
+      "num_tokens": 2,
+      "token_ids": [
+        116,
+        865
+      ],
+      "pieces": [
+        "t",
+        "ransformer"
+      ],
+      "is_single_token": false
+    },
+    "attention": {
+      "num_tokens": 1,
+      "token_ids": [
+        1450
+      ],
+      "pieces": [
+        "attention"
+      ],
+      "is_single_token": true
+    },
+    "self-attention": {
+      "num_tokens": 3,
+      "token_ids": [
+        878,
+        45,
+        1450
+      ],
+      "pieces": [
+        "self",
+        "-",
+        "attention"
+      ],
+      "is_single_token": false
+    },
+    "encoder": {
+      "num_tokens": 3,
+      "token_ids": [
+        268,
+        99,
+        609
+      ],
+      "pieces": [
+        "en",
+        "c",
+        "oder"
+      ],
+      "is_single_token": false
+    },
+    "decoder": {
+      "num_tokens": 1,
+      "token_ids": [
+        1303
+      ],
+      "pieces": [
+        "decoder"
+      ],
+      "is_single_token": true
+    },
+    "rotary": {
+      "num_tokens": 3,
+      "token_ids": [
+        289,
+        116,
+        909
+      ],
+      "pieces": [
+        "ro",
+        "t",
+        "ary"
+      ],
+      "is_single_token": false
+    },
+    "embedding": {
+      "num_tokens": 2,
+      "token_ids": [
+        342,
+        901
+      ],
+      "pieces": [
+        "em",
+        "bedding"
+      ],
+      "is_single_token": false
+    },
+    "contrastive": {
+      "num_tokens": 3,
+      "token_ids": [
+        99,
+        261,
+        1094
+      ],
+      "pieces": [
+        "c",
+        "on",
+        "trastive"
+      ],
+      "is_single_token": false
+    },
+    "infonce": {
+      "num_tokens": 4,
+      "token_ids": [
+        262,
+        102,
+        261,
+        304
+      ],
+      "pieces": [
+        "in",
+        "f",
+        "on",
+        "ce"
+      ],
+      "is_single_token": false
+    },
+    "backpropagation": {
+      "num_tokens": 8,
+      "token_ids": [
+        98,
+        97,
+        99,
+        107,
+        1222,
+        338,
+        103,
+        301
+      ],
+      "pieces": [
+        "b",
+        "a",
+        "c",
+        "k",
+        "pro",
+        "pa",
+        "g",
+        "ation"
+      ],
+      "is_single_token": false
+    },
+    "def": {
+      "num_tokens": 1,
+      "token_ids": [
+        1165
+      ],
+      "pieces": [
+        "def"
+      ],
+      "is_single_token": true
+    },
+    "class": {
+      "num_tokens": 1,
+      "token_ids": [
+        1206
+      ],
+      "pieces": [
+        "class"
+      ],
+      "is_single_token": true
+    },
+    "return": {
+      "num_tokens": 3,
+      "token_ids": [
+        259,
+        345,
+        110
+      ],
+      "pieces": [
+        "re",
+        "tur",
+        "n"
+      ],
+      "is_single_token": false
+    },
+    "async": {
+      "num_tokens": 4,
+      "token_ids": [
+        349,
+        121,
+        110,
+        99
+      ],
+      "pieces": [
+        "as",
+        "y",
+        "n",
+        "c"
+      ],
+      "is_single_token": false
+    },
+    "await": {
+      "num_tokens": 4,
+      "token_ids": [
+        97,
+        119,
+        97,
+        288
+      ],
+      "pieces": [
+        "a",
+        "w",
+        "a",
+        "it"
+      ],
+      "is_single_token": false
+    },
+    "binary_search": {
+      "num_tokens": 3,
+      "token_ids": [
+        98,
+        1139,
+        1175
+      ],
+      "pieces": [
+        "b",
+        "inary",
+        "_search"
+      ],
+      "is_single_token": false
+    },
+    "cache": {
+      "num_tokens": 1,
+      "token_ids": [
+        646
+      ],
+      "pieces": [
+        "cache"
+      ],
+      "is_single_token": true
+    },
+    "algorithm": {
+      "num_tokens": 5,
+      "token_ids": [
+        266,
+        103,
+        283,
+        490,
+        109
+      ],
+      "pieces": [
+        "al",
+        "g",
+        "or",
+        "ith",
+        "m"
+      ],
+      "is_single_token": false
+    },
+    "import": {
+      "num_tokens": 4,
+      "token_ids": [
+        494,
+        112,
+        283,
+        116
+      ],
+      "pieces": [
+        "im",
+        "p",
+        "or",
+        "t"
+      ],
+      "is_single_token": false
+    },
+    "docker": {
+      "num_tokens": 4,
+      "token_ids": [
+        100,
+        425,
+        107,
+        273
+      ],
+      "pieces": [
+        "d",
+        "oc",
+        "k",
+        "er"
+      ],
+      "is_single_token": false
+    }
+  }
+}

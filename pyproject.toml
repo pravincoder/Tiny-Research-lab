@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tinylm-lab"
+version = "0.1.0"
+description = "A small lab for tokenizer, embedding, and language-model experiments."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "PyYAML",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

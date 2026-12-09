@@ -1,0 +1,35 @@
+{
+  "total_duration_sec": 4.54,
+  "total_steps": 9,
+  "best_val_loss": 1.3933,
+  "history": [
+    {
+      "epoch": 1,
+      "step": 3,
+      "train_loss": 1.6513,
+      "val_loss": 1.3933,
+      "learning_rate": 1.7999999999999997e-05,
+      "epoch_duration_sec": 0.52,
+      "device": "cpu"
+    },
+    {
+      "epoch": 2,
+      "step": 6,
+      "train_loss": 0.7381,
+      "val_loss": 1.3953,
+      "learning_rate": 3.5999999999999994e-05,
+      "epoch_duration_sec": 0.45,
+      "device": "cpu"
+    },
+    {
+      "epoch": 3,
+      "step": 9,
+      "train_loss": 0.1941,
+      "val_loss": 2.1273,
+      "learning_rate": 5.399999999999999e-05,
+      "epoch_duration_sec": 0.44,
+      "device": "cpu"
+    }
+  ],
+  "device": "cpu"
+}

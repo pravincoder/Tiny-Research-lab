@@ -1,0 +1,20 @@
+# Byte-Level BPE Tokenizer Configuration for TinyLM and TinyEmbed
+vocab_size: 16000
+min_frequency: 2
+pattern: "'(?:[sdmt]|ll|ve|re)| ?\\w+| ?[^\\s\\w]+|\\s+(?!\\S)|\\s+"
+
+special_tokens:
+  "<pad>": 15995
+  "<unk>": 15996
+  "<s>": 15997
+  "</s>": 15998
+  "<mask>": 15999
+
+corpus_mixture:
+  general_english: 0.60
+  ai_ml: 0.20
+  software_engineering: 0.20
+
+artifacts:
+  tokenizer_path: "artifacts/tokenizer/tokenizer.json"
+  stats_path: "artifacts/tokenizer/tokenizer_stats.json"
